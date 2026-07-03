@@ -1,0 +1,12 @@
+﻿<h1>Bienvenido</h1>
+
+<ul>
+    @{
+        int numVeces = (int)ViewData["numVeces"];
+
+        for (int i = 1; i <= numVeces; i++)
+        {
+            <li>@ViewData["nombreCompleto"], veces mostrado = @i</li>
+        }
+    }
+</ul>

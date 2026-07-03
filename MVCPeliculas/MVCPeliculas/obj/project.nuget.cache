@@ -1,0 +1,12 @@
+{
+  "version": 2,
+  "dgSpecHash": "MFuh/MocABE=",
+  "success": true,
+  "projectFilePath": "C:\\Users\\nemes\\source\\repos\\MVCPeliculas\\MVCPeliculas\\MVCPeliculas.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\nemes\\.nuget\\packages\\microsoft.entityframeworkcore\\10.0.9\\microsoft.entityframeworkcore.10.0.9.nupkg.sha512",
+    "C:\\Users\\nemes\\.nuget\\packages\\microsoft.entityframeworkcore.abstractions\\10.0.9\\microsoft.entityframeworkcore.abstractions.10.0.9.nupkg.sha512",
+    "C:\\Users\\nemes\\.nuget\\packages\\microsoft.entityframeworkcore.analyzers\\10.0.9\\microsoft.entityframeworkcore.analyzers.10.0.9.nupkg.sha512"
+  ],
+  "logs": []
+}
