@@ -3,28 +3,72 @@
   "WorkspaceRootPath": "C:\\Users\\nemes\\source\\repos\\MVCPeliculas\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{DD96E111-98DE-0EAB-2D3D-C696372394D8}|MVCPeliculas\\MVCPeliculas.csproj|c:\\users\\nemes\\source\\repos\\mvcpeliculas\\mvcpeliculas\\views\\helloworld\\welcome.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
-      "RelativeMoniker": "D:0:0:{DD96E111-98DE-0EAB-2D3D-C696372394D8}|MVCPeliculas\\MVCPeliculas.csproj|solutionrelative:mvcpeliculas\\views\\helloworld\\welcome.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
-    },
-    {
       "AbsoluteMoniker": "D:0:0:{DD96E111-98DE-0EAB-2D3D-C696372394D8}|MVCPeliculas\\MVCPeliculas.csproj|c:\\users\\nemes\\source\\repos\\mvcpeliculas\\mvcpeliculas\\controllers\\helloworldcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{DD96E111-98DE-0EAB-2D3D-C696372394D8}|MVCPeliculas\\MVCPeliculas.csproj|solutionrelative:mvcpeliculas\\controllers\\helloworldcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{DD96E111-98DE-0EAB-2D3D-C696372394D8}|MVCPeliculas\\MVCPeliculas.csproj|c:\\users\\nemes\\source\\repos\\mvcpeliculas\\mvcpeliculas\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{DD96E111-98DE-0EAB-2D3D-C696372394D8}|MVCPeliculas\\MVCPeliculas.csproj|solutionrelative:mvcpeliculas\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{DD96E111-98DE-0EAB-2D3D-C696372394D8}|MVCPeliculas\\MVCPeliculas.csproj|c:\\users\\nemes\\source\\repos\\mvcpeliculas\\mvcpeliculas\\controllers\\generocontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DD96E111-98DE-0EAB-2D3D-C696372394D8}|MVCPeliculas\\MVCPeliculas.csproj|solutionrelative:mvcpeliculas\\controllers\\generocontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{DD96E111-98DE-0EAB-2D3D-C696372394D8}|MVCPeliculas\\MVCPeliculas.csproj|c:\\users\\nemes\\source\\repos\\mvcpeliculas\\mvcpeliculas\\data\\peliculasdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{DD96E111-98DE-0EAB-2D3D-C696372394D8}|MVCPeliculas\\MVCPeliculas.csproj|solutionrelative:mvcpeliculas\\data\\peliculasdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{DD96E111-98DE-0EAB-2D3D-C696372394D8}|MVCPeliculas\\MVCPeliculas.csproj|c:\\users\\nemes\\source\\repos\\mvcpeliculas\\mvcpeliculas\\views\\pelicula\\delete.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{DD96E111-98DE-0EAB-2D3D-C696372394D8}|MVCPeliculas\\MVCPeliculas.csproj|solutionrelative:mvcpeliculas\\views\\pelicula\\delete.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DD96E111-98DE-0EAB-2D3D-C696372394D8}|MVCPeliculas\\MVCPeliculas.csproj|c:\\users\\nemes\\source\\repos\\mvcpeliculas\\mvcpeliculas\\views\\pelicula\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{DD96E111-98DE-0EAB-2D3D-C696372394D8}|MVCPeliculas\\MVCPeliculas.csproj|solutionrelative:mvcpeliculas\\views\\pelicula\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DD96E111-98DE-0EAB-2D3D-C696372394D8}|MVCPeliculas\\MVCPeliculas.csproj|c:\\users\\nemes\\source\\repos\\mvcpeliculas\\mvcpeliculas\\views\\pelicula\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{DD96E111-98DE-0EAB-2D3D-C696372394D8}|MVCPeliculas\\MVCPeliculas.csproj|solutionrelative:mvcpeliculas\\views\\pelicula\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DD96E111-98DE-0EAB-2D3D-C696372394D8}|MVCPeliculas\\MVCPeliculas.csproj|c:\\users\\nemes\\source\\repos\\mvcpeliculas\\mvcpeliculas\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{DD96E111-98DE-0EAB-2D3D-C696372394D8}|MVCPeliculas\\MVCPeliculas.csproj|solutionrelative:mvcpeliculas\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\nemes\\source\\repos\\MVCPeliculas\\MVCPeliculas\\Controllers\\PeliculasController.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:MVCPeliculas\\Controllers\\PeliculasController.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\nemes\\source\\repos\\MVCPeliculas\\MVCPeliculas\\Migrations\\20260710010330_Pelicula_Col_Movie.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:MVCPeliculas\\Migrations\\20260710010330_Pelicula_Col_Movie.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{DD96E111-98DE-0EAB-2D3D-C696372394D8}|MVCPeliculas\\MVCPeliculas.csproj|c:\\users\\nemes\\source\\repos\\mvcpeliculas\\mvcpeliculas\\models\\pelicula.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{DD96E111-98DE-0EAB-2D3D-C696372394D8}|MVCPeliculas\\MVCPeliculas.csproj|solutionrelative:mvcpeliculas\\models\\pelicula.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{DD96E111-98DE-0EAB-2D3D-C696372394D8}|MVCPeliculas\\MVCPeliculas.csproj|c:\\users\\nemes\\source\\repos\\mvcpeliculas\\mvcpeliculas\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
-      "RelativeMoniker": "D:0:0:{DD96E111-98DE-0EAB-2D3D-C696372394D8}|MVCPeliculas\\MVCPeliculas.csproj|solutionrelative:mvcpeliculas\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+      "AbsoluteMoniker": "D:0:0:{DD96E111-98DE-0EAB-2D3D-C696372394D8}|MVCPeliculas\\MVCPeliculas.csproj|c:\\users\\nemes\\source\\repos\\mvcpeliculas\\mvcpeliculas\\models\\genero.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DD96E111-98DE-0EAB-2D3D-C696372394D8}|MVCPeliculas\\MVCPeliculas.csproj|solutionrelative:mvcpeliculas\\models\\genero.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\nemes\\source\\repos\\MVCPeliculas\\MVCPeliculas\\Migrations\\20260710005350_Pelicula_Col_Nemesis.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:MVCPeliculas\\Migrations\\20260710005350_Pelicula_Col_Nemesis.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\nemes\\source\\repos\\MVCPeliculas\\MVCPeliculas\\Migrations\\20260710004151_Pelicula_Col_Director.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:MVCPeliculas\\Migrations\\20260710004151_Pelicula_Col_Director.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\nemes\\source\\repos\\MVCPeliculas\\MVCPeliculas\\Migrations\\20260710003949_Pelicula_Col_Director_Sala.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:MVCPeliculas\\Migrations\\20260710003949_Pelicula_Col_Director_Sala.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DD96E111-98DE-0EAB-2D3D-C696372394D8}|MVCPeliculas\\MVCPeliculas.csproj|c:\\users\\nemes\\source\\repos\\mvcpeliculas\\mvcpeliculas\\migrations\\20260710002556_migracion_inicial.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DD96E111-98DE-0EAB-2D3D-C696372394D8}|MVCPeliculas\\MVCPeliculas.csproj|solutionrelative:mvcpeliculas\\migrations\\20260710002556_migracion_inicial.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DD96E111-98DE-0EAB-2D3D-C696372394D8}|MVCPeliculas\\MVCPeliculas.csproj|c:\\users\\nemes\\source\\repos\\mvcpeliculas\\mvcpeliculas\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{DD96E111-98DE-0EAB-2D3D-C696372394D8}|MVCPeliculas\\MVCPeliculas.csproj|solutionrelative:mvcpeliculas\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DD96E111-98DE-0EAB-2D3D-C696372394D8}|MVCPeliculas\\MVCPeliculas.csproj|c:\\users\\nemes\\source\\repos\\mvcpeliculas\\mvcpeliculas\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DD96E111-98DE-0EAB-2D3D-C696372394D8}|MVCPeliculas\\MVCPeliculas.csproj|solutionrelative:mvcpeliculas\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DD96E111-98DE-0EAB-2D3D-C696372394D8}|MVCPeliculas\\MVCPeliculas.csproj|c:\\users\\nemes\\source\\repos\\mvcpeliculas\\mvcpeliculas\\views\\helloworld\\welcome.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{DD96E111-98DE-0EAB-2D3D-C696372394D8}|MVCPeliculas\\MVCPeliculas.csproj|solutionrelative:mvcpeliculas\\views\\helloworld\\welcome.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{DD96E111-98DE-0EAB-2D3D-C696372394D8}|MVCPeliculas\\MVCPeliculas.csproj|c:\\users\\nemes\\source\\repos\\mvcpeliculas\\mvcpeliculas\\views\\helloworld\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
@@ -42,11 +86,76 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 4,
+          "SelectedChildIndex": 8,
           "Children": [
             {
               "$type": "Bookmark",
               "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "GeneroController.cs",
+              "DocumentMoniker": "C:\\Users\\nemes\\source\\repos\\MVCPeliculas\\MVCPeliculas\\Controllers\\GeneroController.cs",
+              "RelativeDocumentMoniker": "MVCPeliculas\\Controllers\\GeneroController.cs",
+              "ToolTip": "C:\\Users\\nemes\\source\\repos\\MVCPeliculas\\MVCPeliculas\\Controllers\\GeneroController.cs",
+              "RelativeToolTip": "MVCPeliculas\\Controllers\\GeneroController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-10T03:48:37.762Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Details.cshtml",
+              "DocumentMoniker": "C:\\Users\\nemes\\source\\repos\\MVCPeliculas\\MVCPeliculas\\Views\\Pelicula\\Details.cshtml",
+              "RelativeDocumentMoniker": "MVCPeliculas\\Views\\Pelicula\\Details.cshtml",
+              "ToolTip": "C:\\Users\\nemes\\source\\repos\\MVCPeliculas\\MVCPeliculas\\Views\\Pelicula\\Details.cshtml",
+              "RelativeToolTip": "MVCPeliculas\\Views\\Pelicula\\Details.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-07-10T03:48:32.049Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Delete.cshtml",
+              "DocumentMoniker": "C:\\Users\\nemes\\source\\repos\\MVCPeliculas\\MVCPeliculas\\Views\\Pelicula\\Delete.cshtml",
+              "RelativeDocumentMoniker": "MVCPeliculas\\Views\\Pelicula\\Delete.cshtml",
+              "ToolTip": "C:\\Users\\nemes\\source\\repos\\MVCPeliculas\\MVCPeliculas\\Views\\Pelicula\\Delete.cshtml",
+              "RelativeToolTip": "MVCPeliculas\\Views\\Pelicula\\Delete.cshtml",
+              "ViewState": "AgIAABIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-07-10T03:48:25.813Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Create.cshtml",
+              "DocumentMoniker": "C:\\Users\\nemes\\source\\repos\\MVCPeliculas\\MVCPeliculas\\Views\\Pelicula\\Create.cshtml",
+              "RelativeDocumentMoniker": "MVCPeliculas\\Views\\Pelicula\\Create.cshtml",
+              "ToolTip": "C:\\Users\\nemes\\source\\repos\\MVCPeliculas\\MVCPeliculas\\Views\\Pelicula\\Create.cshtml",
+              "RelativeToolTip": "MVCPeliculas\\Views\\Pelicula\\Create.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABsAAAAkAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-07-10T03:48:13.86Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "_Layout.cshtml",
+              "DocumentMoniker": "C:\\Users\\nemes\\source\\repos\\MVCPeliculas\\MVCPeliculas\\Views\\Shared\\_Layout.cshtml",
+              "RelativeDocumentMoniker": "MVCPeliculas\\Views\\Shared\\_Layout.cshtml",
+              "ToolTip": "C:\\Users\\nemes\\source\\repos\\MVCPeliculas\\MVCPeliculas\\Views\\Shared\\_Layout.cshtml",
+              "RelativeToolTip": "MVCPeliculas\\Views\\Shared\\_Layout.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-07-03T00:55:35.091Z",
+              "EditorCaption": ""
             },
             {
               "$type": "Bookmark",
@@ -54,33 +163,150 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 3,
-              "Title": "PeliculasDbContext.cs",
-              "DocumentMoniker": "C:\\Users\\nemes\\source\\repos\\MVCPeliculas\\MVCPeliculas\\Data\\PeliculasDbContext.cs",
-              "RelativeDocumentMoniker": "MVCPeliculas\\Data\\PeliculasDbContext.cs",
-              "ToolTip": "C:\\Users\\nemes\\source\\repos\\MVCPeliculas\\MVCPeliculas\\Data\\PeliculasDbContext.cs",
-              "RelativeToolTip": "MVCPeliculas\\Data\\PeliculasDbContext.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAArAAAAAAAAAA==",
+              "DocumentIndex": 6,
+              "Title": "PeliculasController.cs",
+              "DocumentMoniker": "C:\\Users\\nemes\\source\\repos\\MVCPeliculas\\MVCPeliculas\\Controllers\\PeliculasController.cs",
+              "RelativeDocumentMoniker": "MVCPeliculas\\Controllers\\PeliculasController.cs",
+              "ToolTip": "C:\\Users\\nemes\\source\\repos\\MVCPeliculas\\MVCPeliculas\\Controllers\\PeliculasController.cs",
+              "RelativeToolTip": "MVCPeliculas\\Controllers\\PeliculasController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-07-03T01:21:07.318Z",
+              "WhenOpened": "2026-07-10T01:06:32.317Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 4,
+              "DocumentIndex": 0,
+              "Title": "HelloWorldController.cs",
+              "DocumentMoniker": "C:\\Users\\nemes\\source\\repos\\MVCPeliculas\\MVCPeliculas\\Controllers\\HelloWorldController.cs",
+              "RelativeDocumentMoniker": "MVCPeliculas\\Controllers\\HelloWorldController.cs",
+              "ToolTip": "C:\\Users\\nemes\\source\\repos\\MVCPeliculas\\MVCPeliculas\\Controllers\\HelloWorldController.cs",
+              "RelativeToolTip": "MVCPeliculas\\Controllers\\HelloWorldController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-02T23:48:48.54Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "20260710010330_Pelicula_Col_Movie.cs",
+              "DocumentMoniker": "C:\\Users\\nemes\\source\\repos\\MVCPeliculas\\MVCPeliculas\\Migrations\\20260710010330_Pelicula_Col_Movie.cs",
+              "RelativeDocumentMoniker": "MVCPeliculas\\Migrations\\20260710010330_Pelicula_Col_Movie.cs",
+              "ToolTip": "C:\\Users\\nemes\\source\\repos\\MVCPeliculas\\MVCPeliculas\\Migrations\\20260710010330_Pelicula_Col_Movie.cs",
+              "RelativeToolTip": "MVCPeliculas\\Migrations\\20260710010330_Pelicula_Col_Movie.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-10T01:03:30.967Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "Genero.cs",
+              "DocumentMoniker": "C:\\Users\\nemes\\source\\repos\\MVCPeliculas\\MVCPeliculas\\Models\\Genero.cs",
+              "RelativeDocumentMoniker": "MVCPeliculas\\Models\\Genero.cs",
+              "ToolTip": "C:\\Users\\nemes\\source\\repos\\MVCPeliculas\\MVCPeliculas\\Models\\Genero.cs",
+              "RelativeToolTip": "MVCPeliculas\\Models\\Genero.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-10T01:00:46.759Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
               "Title": "Pelicula.cs",
               "DocumentMoniker": "C:\\Users\\nemes\\source\\repos\\MVCPeliculas\\MVCPeliculas\\Models\\Pelicula.cs",
               "RelativeDocumentMoniker": "MVCPeliculas\\Models\\Pelicula.cs",
               "ToolTip": "C:\\Users\\nemes\\source\\repos\\MVCPeliculas\\MVCPeliculas\\Models\\Pelicula.cs",
               "RelativeToolTip": "MVCPeliculas\\Models\\Pelicula.cs",
-              "ViewState": "AgIAAAIAAAAAAAAAAAAxwAoAAAABAAAAAAAAAA==",
+              "ViewState": "AgIAAAkAAAAAAAAAAAA1wBUAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-07-03T01:10:11.639Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 0,
+              "DocumentIndex": 10,
+              "Title": "20260710005350_Pelicula_Col_Nemesis.cs",
+              "DocumentMoniker": "C:\\Users\\nemes\\source\\repos\\MVCPeliculas\\MVCPeliculas\\Migrations\\20260710005350_Pelicula_Col_Nemesis.cs",
+              "RelativeDocumentMoniker": "MVCPeliculas\\Migrations\\20260710005350_Pelicula_Col_Nemesis.cs",
+              "ToolTip": "C:\\Users\\nemes\\source\\repos\\MVCPeliculas\\MVCPeliculas\\Migrations\\20260710005350_Pelicula_Col_Nemesis.cs",
+              "RelativeToolTip": "MVCPeliculas\\Migrations\\20260710005350_Pelicula_Col_Nemesis.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-10T00:53:50.486Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "20260710004151_Pelicula_Col_Director.cs",
+              "DocumentMoniker": "C:\\Users\\nemes\\source\\repos\\MVCPeliculas\\MVCPeliculas\\Migrations\\20260710004151_Pelicula_Col_Director.cs",
+              "RelativeDocumentMoniker": "MVCPeliculas\\Migrations\\20260710004151_Pelicula_Col_Director.cs",
+              "ToolTip": "C:\\Users\\nemes\\source\\repos\\MVCPeliculas\\MVCPeliculas\\Migrations\\20260710004151_Pelicula_Col_Director.cs",
+              "RelativeToolTip": "MVCPeliculas\\Migrations\\20260710004151_Pelicula_Col_Director.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-10T00:41:52.008Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "20260710003949_Pelicula_Col_Director_Sala.cs",
+              "DocumentMoniker": "C:\\Users\\nemes\\source\\repos\\MVCPeliculas\\MVCPeliculas\\Migrations\\20260710003949_Pelicula_Col_Director_Sala.cs",
+              "RelativeDocumentMoniker": "MVCPeliculas\\Migrations\\20260710003949_Pelicula_Col_Director_Sala.cs",
+              "ToolTip": "C:\\Users\\nemes\\source\\repos\\MVCPeliculas\\MVCPeliculas\\Migrations\\20260710003949_Pelicula_Col_Director_Sala.cs",
+              "RelativeToolTip": "MVCPeliculas\\Migrations\\20260710003949_Pelicula_Col_Director_Sala.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-10T00:39:49.746Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "20260710002556_Migracion_Inicial.cs",
+              "DocumentMoniker": "C:\\Users\\nemes\\source\\repos\\MVCPeliculas\\MVCPeliculas\\Migrations\\20260710002556_Migracion_Inicial.cs",
+              "RelativeDocumentMoniker": "MVCPeliculas\\Migrations\\20260710002556_Migracion_Inicial.cs",
+              "ToolTip": "C:\\Users\\nemes\\source\\repos\\MVCPeliculas\\MVCPeliculas\\Migrations\\20260710002556_Migracion_Inicial.cs",
+              "RelativeToolTip": "MVCPeliculas\\Migrations\\20260710002556_Migracion_Inicial.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-10T00:25:57.146Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\nemes\\source\\repos\\MVCPeliculas\\MVCPeliculas\\appsettings.json",
+              "RelativeDocumentMoniker": "MVCPeliculas\\appsettings.json",
+              "ToolTip": "C:\\Users\\nemes\\source\\repos\\MVCPeliculas\\MVCPeliculas\\appsettings.json",
+              "RelativeToolTip": "MVCPeliculas\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-07-10T00:03:32.755Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\nemes\\source\\repos\\MVCPeliculas\\MVCPeliculas\\Program.cs",
+              "RelativeDocumentMoniker": "MVCPeliculas\\Program.cs",
+              "ToolTip": "C:\\Users\\nemes\\source\\repos\\MVCPeliculas\\MVCPeliculas\\Program.cs",
+              "RelativeToolTip": "MVCPeliculas\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-03T00:12:22.143Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
               "Title": "Welcome.cshtml",
               "DocumentMoniker": "C:\\Users\\nemes\\source\\repos\\MVCPeliculas\\MVCPeliculas\\Views\\HelloWorld\\Welcome.cshtml",
               "RelativeDocumentMoniker": "MVCPeliculas\\Views\\HelloWorld\\Welcome.cshtml",
@@ -93,46 +319,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 5,
-              "Title": "_Layout.cshtml",
-              "DocumentMoniker": "C:\\Users\\nemes\\source\\repos\\MVCPeliculas\\MVCPeliculas\\Views\\Shared\\_Layout.cshtml",
-              "RelativeDocumentMoniker": "MVCPeliculas\\Views\\Shared\\_Layout.cshtml",
-              "ToolTip": "C:\\Users\\nemes\\source\\repos\\MVCPeliculas\\MVCPeliculas\\Views\\Shared\\_Layout.cshtml",
-              "RelativeToolTip": "MVCPeliculas\\Views\\Shared\\_Layout.cshtml",
-              "ViewState": "AgIAAAMAAAAAAAAAAAAAAAcAAABJAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2026-07-03T00:55:35.091Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 1,
-              "Title": "HelloWorldController.cs",
-              "DocumentMoniker": "C:\\Users\\nemes\\source\\repos\\MVCPeliculas\\MVCPeliculas\\Controllers\\HelloWorldController.cs",
-              "RelativeDocumentMoniker": "MVCPeliculas\\Controllers\\HelloWorldController.cs",
-              "ToolTip": "C:\\Users\\nemes\\source\\repos\\MVCPeliculas\\MVCPeliculas\\Controllers\\HelloWorldController.cs",
-              "RelativeToolTip": "MVCPeliculas\\Controllers\\HelloWorldController.cs",
-              "ViewState": "AgIAAAgAAAAAAAAAAAAAwBEAAAAJAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-07-02T23:48:48.54Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 2,
-              "Title": "Program.cs",
-              "DocumentMoniker": "C:\\Users\\nemes\\source\\repos\\MVCPeliculas\\MVCPeliculas\\Program.cs",
-              "RelativeDocumentMoniker": "MVCPeliculas\\Program.cs",
-              "ToolTip": "C:\\Users\\nemes\\source\\repos\\MVCPeliculas\\MVCPeliculas\\Program.cs",
-              "RelativeToolTip": "MVCPeliculas\\Program.cs",
-              "ViewState": "AgIAAAwAAAAAAAAAAAAAABwAAABFAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-07-03T00:12:22.143Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 7,
+              "DocumentIndex": 18,
               "Title": "Index.cshtml",
               "DocumentMoniker": "C:\\Users\\nemes\\source\\repos\\MVCPeliculas\\MVCPeliculas\\Views\\Home\\Index.cshtml",
               "RelativeDocumentMoniker": "MVCPeliculas\\Views\\Home\\Index.cshtml",
@@ -145,7 +332,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 6,
+              "DocumentIndex": 17,
               "Title": "Index.cshtml",
               "DocumentMoniker": "C:\\Users\\nemes\\source\\repos\\MVCPeliculas\\MVCPeliculas\\Views\\HelloWorld\\Index.cshtml",
               "RelativeDocumentMoniker": "MVCPeliculas\\Views\\HelloWorld\\Index.cshtml",
